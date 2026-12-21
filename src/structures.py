@@ -1,11 +1,10 @@
 class Stack:
-
     def __init__(self):
         self.items = []
 
     def push(self, value):
         self.items.append(value)
-    
+
     def peek(self):
         if not self.items:
             raise IndexError("Stack is empty")

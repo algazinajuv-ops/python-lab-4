@@ -10,13 +10,15 @@ def bubble_sort(array):
             break
     return result
 
+
 def merge_sort(array):
     if len(array) <= 1:
         return array.copy()
-    half = len(array)//2
+    half = len(array) // 2
     left = merge_sort(array[:half])
     right = merge_sort(array[half:])
     return merge(left, right)
+
 
 def merge(left, right):
     result = []
@@ -25,10 +27,10 @@ def merge(left, right):
     while i < len(left) and j < len(right):
         if left[i] <= right[j]:
             result.append(left[i])
-            i+=1
+            i += 1
         else:
             result.append(right[j])
-            j+=1
-    result.extend(left[i:])#добавление оставшихся элементов
+            j += 1
+    result.extend(left[i:])  # добавление оставшихся элементов
     result.extend(right[j:])
     return result
